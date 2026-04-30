@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utter Through Writing | Editorial Press</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Geist:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .fade-in-up {
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .fade-in {
+            animation: fadeIn 1s ease 0.5s forwards;
+            opacity: 0;
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+        .reveal.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="min-h-[100dvh] bg-[#F7F5F0] text-[#111111] font-['Playfair_Display',_serif] selection:bg-[#8B2626] selection:text-[#F7F5F0] overflow-x-hidden">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 mix-blend-difference text-[#F7F5F0] px-6 md:px-12 py-8 flex justify-between items-start pointer-events-none">
+        <div class="flex flex-col gap-1 pointer-events-auto">
+            <span class="text-sm tracking-widest uppercase font-['Geist',_sans-serif] font-medium">Utter</span>
+            <span class="text-xs tracking-widest uppercase font-['Geist',_sans-serif] opacity-70">Through Writing</span>
+        </div>
+        <a 
+            href="https://wa.me/27621167483" 
+            target="_blank" 
+            rel="noreferrer"
+            class="pointer-events-auto text-sm tracking-widest uppercase font-['Geist',_sans-serif] border-b border-[#F7F5F0] pb-1 hover:text-[#8B2626] hover:border-[#8B2626] transition-colors"
+        >
+            Acquire
+        </a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-[90vh] flex flex-col justify-end pb-24 px-6 md:px-12 pt-32">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-end">
+            <div class="md:col-span-8 z-10">
+                <h1 class="text-6xl md:text-8xl lg:text-[10rem] leading-[0.85] tracking-tight mb-8 fade-in-up">
+                    Utter<br/>
+                    <span class="italic text-[#8B2626]">Through</span><br/>
+                    Writing.
+                </h1>
+                <p class="max-w-xl text-xl md:text-2xl leading-relaxed fade-in">
+                    The definitive artifact for the slow, deliberate mind. Handbound in South Africa for those who still believe in the permanence of ink.
+                </p>
+            </div>
+            
+            <div class="md:col-span-4 relative h-[50vh] md:h-[70vh] w-full mt-12 md:mt-0">
+                <div data-parallax="150" class="absolute inset-0">
+                    <img 
+                        src="assets/editorial-hero.png" 
+                        alt="Leather bound journal and pen" 
+                        class="w-full h-full object-cover grayscale contrast-125"
+                    />
+                </div>
+                <div class="absolute -bottom-12 -left-12 w-32 h-32 md:w-48 md:h-48 bg-[#F7F5F0] p-4 z-20 shadow-2xl">
+                    <img src="assets/utter-logo.jpg" alt="Utter Through Writing Logo" class="w-full h-full object-contain mix-blend-multiply grayscale" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy / Editor's Letter -->
+    <section class="py-24 md:py-48 px-6 md:px-12 border-t border-[#111111]/20 mt-24">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+            <div class="md:col-span-3 mb-8 md:mb-0">
+                <span class="text-sm tracking-widest uppercase font-['Geist',_sans-serif] font-medium text-[#8B2626]">
+                    Editor's Note — 01
+                </span>
+            </div>
+            <div class="md:col-span-6 text-2xl md:text-4xl leading-snug">
+                <p class="mb-12">
+                    <span class="float-left text-7xl md:text-[10rem] leading-[0.7] pr-6 pt-2 font-bold text-[#8B2626]">I</span>
+                    n an era defined by the ephemeral, the act of setting pen to paper has become a quiet rebellion. A screen forgets as soon as it refreshes, but paper remembers. It holds the impression of your hand, the hesitation in your stroke, the urgency of your thought.
+                </p>
+                <p class="mb-8 opacity-80 text-xl md:text-2xl">
+                    We do not craft notebooks; we craft archives for the inner life. Each journal is a provocation to slow down, to think deeply, and to leave a permanent mark in a fleeting world. The grain of the paper, the smell of the ink, the resistance of the page—these are not mere details. They are the friction that forces you to be present.
+                </p>
+            </div>
+            <div class="md:col-span-3 relative h-64 md:h-auto overflow-hidden">
+                <img 
+                    data-parallax="-100"
+                    src="assets/editorial-process.png" 
+                    alt="Hands writing" 
+                    class="w-full h-[120%] object-cover grayscale origin-top"
+                />
+            </div>
+        </div>
+    </section>
+
+    <!-- Materials / Craft Showcase -->
+    <section class="py-32 bg-[#111111] text-[#F7F5F0] px-6 md:px-12">
+        <div class="mb-24 flex flex-col md:flex-row justify-between items-end border-b border-[#F7F5F0]/20 pb-8">
+            <h2 class="text-5xl md:text-7xl italic">The Architecture<br/>of Thought.</h2>
+            <span class="text-sm tracking-widest uppercase font-['Geist',_sans-serif] mt-8 md:mt-0 opacity-50">Materials & Construction</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-16 md:gap-12">
+            
+            <div class="flex flex-col group cursor-crosshair reveal">
+                <div class="aspect-[3/4] mb-8 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-[#8B2626]/20 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <img src="assets/editorial-detail.png" alt="Paper texture" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 grayscale contrast-125" />
+                </div>
+                <div class="flex gap-4">
+                    <span class="text-sm font-['Geist',_sans-serif] opacity-50">I.</span>
+                    <div>
+                        <h3 class="text-2xl mb-4 italic text-[#8B2626]">The Substrate</h3>
+                        <p class="text-sm font-['Geist',_sans-serif] leading-relaxed opacity-80 uppercase tracking-wide">
+                            Heavy-weight, acid-free cream stock that takes ink without hesitation. Deckled edges that remind you it was cut by human hands.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:mt-24 group cursor-crosshair reveal" style="transition-delay: 0.2s">
+                <div class="aspect-[3/4] mb-8 overflow-hidden relative">
+                    <div class="absolute inset-0 bg-[#8B2626]/20 mix-blend-multiply z-10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <img src="assets/editorial-hero.png" alt="Leather binding" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 grayscale contrast-150" />
+                </div>
+                <div class="flex gap-4">
+                    <span class="text-sm font-['Geist',_sans-serif] opacity-50">II.</span>
+                    <div>
+                        <h3 class="text-2xl mb-4 italic text-[#8B2626]">The Binding</h3>
+                        <p class="text-sm font-['Geist',_sans-serif] leading-relaxed opacity-80 uppercase tracking-wide">
+                            Smyth-sewn to lie perfectly flat. Bound in materials chosen not just for durability, but for how they will age alongside your thoughts.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:mt-48 group cursor-crosshair reveal" style="transition-delay: 0.4s">
+                <div class="aspect-[3/4] mb-8 overflow-hidden bg-[#F7F5F0] p-16 relative">
+                    <img src="assets/utter-logo.jpg" alt="The Mark" class="w-full h-full object-contain mix-blend-multiply grayscale opacity-80 group-hover:scale-110 group-hover:opacity-100 transition-all duration-700" />
+                </div>
+                <div class="flex gap-4">
+                    <span class="text-sm font-['Geist',_sans-serif] opacity-50">III.</span>
+                    <div>
+                        <h3 class="text-2xl mb-4 italic text-[#8B2626]">The Mark</h3>
+                        <p class="text-sm font-['Geist',_sans-serif] leading-relaxed opacity-80 uppercase tracking-wide">
+                            Blind debossed with the Utter insignia. A quiet seal of uncompromising quality, handcrafted in Johannesburg.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Acquisition Section -->
+    <section class="py-48 px-6 md:px-12 flex flex-col items-center justify-center text-center">
+        <h2 class="text-5xl md:text-8xl mb-8 max-w-4xl italic leading-tight reveal">
+            Begin your<br/><span class="text-[#8B2626]">archive.</span>
+        </h2>
+        <p class="mb-12 max-w-md mx-auto text-lg opacity-80 reveal">
+            Our journals are produced in limited quantities. Reach out to secure your edition.
+        </p>
+        <a 
+            href="https://wa.me/27621167483"
+            target="_blank"
+            rel="noreferrer"
+            class="group relative inline-flex items-center justify-center px-16 py-8 bg-[#111111] text-[#F7F5F0] font-['Geist',_sans-serif] tracking-[0.2em] uppercase text-sm overflow-hidden reveal"
+        >
+            <span class="relative z-10 transition-colors group-hover:text-[#F7F5F0]">WhatsApp 062 116 7483</span>
+            <div class="absolute inset-0 bg-[#8B2626] transform translate-y-full group-hover:translate-y-0 transition-transform duration-500 ease-[0.19,1,0.22,1]"></div>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 md:px-12 border-t border-[#111111]/20 flex flex-col md:flex-row justify-between items-center gap-4 font-['Geist',_sans-serif] text-xs uppercase tracking-widest">
+        <span>© 2026 Utter Through Writing</span>
+        <div class="flex gap-8">
+            <span class="opacity-50 hover:opacity-100 transition-opacity cursor-crosshair">Johannesburg</span>
+            <span class="opacity-50 hover:opacity-100 transition-opacity cursor-crosshair">South Africa</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
